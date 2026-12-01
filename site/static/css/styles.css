@@ -929,3 +929,31 @@ input[type="checkbox"]:hover {
   margin-bottom: 10px;
   line-height: 1.5;
 }
+
+figure {
+    margin: 2rem auto;
+    width: 90%;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+figure figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9em;
+    font-style: italic;
+    text-align: left;
+}
+
+figure figcaption p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    figure {
+        width: 96%;
+    }
+}

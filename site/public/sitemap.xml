@@ -2,25 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.bonnycode.com/categories/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.bonnycode.com/tags/curriculum/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.bonnycode.com/tags/education/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.bonnycode.com/posts/</loc>
-    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.bonnycode.com/posts/three-villages/</loc>
-    <lastmod>2026-11-18T00:00:00+00:00</lastmod>
+    <loc>https://www.bonnycode.com/categories/software-engineering/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.bonnycode.com/tags/books/</loc>
-    <lastmod>2026-11-13T11:24:28-08:00</lastmod>
+    <loc>https://www.bonnycode.com/tags/software-engineering/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.bonnycode.com/tags/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.bonnycode.com/tags/teaching/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.bonnycode.com/posts/software-engineering-2027/</loc>
+    <lastmod>2026-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.bonnycode.com/posts/three-villages/</loc>
+    <lastmod>2026-11-18T09:35:53-08:00</lastmod>
+  </url><url>
+    <loc>https://www.bonnycode.com/tags/books/</loc>
     <lastmod>2026-11-13T11:24:28-08:00</lastmod>
   </url><url>
     <loc>https://www.bonnycode.com/posts/you-should-read-middlemarch/</loc>
     <lastmod>2026-11-13T11:24:28-08:00</lastmod>
   </url><url>
     <loc>https://www.bonnycode.com/tags/data-science/</loc>
-    <lastmod>2026-11-02T18:02:25-08:00</lastmod>
-  </url><url>
-    <loc>https://www.bonnycode.com/tags/teaching/</loc>
     <lastmod>2026-11-02T18:02:25-08:00</lastmod>
   </url><url>
     <loc>https://www.bonnycode.com/posts/what-you-dont-see/</loc>
@@ -44,9 +62,6 @@
     <loc>https://www.bonnycode.com/categories/career--professional/</loc>
     <lastmod>2026-01-20T10:20:21-08:00</lastmod>
   </url><url>
-    <loc>https://www.bonnycode.com/categories/</loc>
-    <lastmod>2026-01-20T10:20:21-08:00</lastmod>
-  </url><url>
     <loc>https://www.bonnycode.com/tags/leadership/</loc>
     <lastmod>2026-01-20T10:20:21-08:00</lastmod>
   </url><url>
@@ -55,9 +70,6 @@
   </url><url>
     <loc>https://www.bonnycode.com/posts/where-feedback-goes-to-die/</loc>
     <lastmod>2026-01-20T10:20:21-08:00</lastmod>
-  </url><url>
-    <loc>https://www.bonnycode.com/tags/software-engineering/</loc>
-    <lastmod>2025-12-02T07:09:54-08:00</lastmod>
   </url><url>
     <loc>https://www.bonnycode.com/posts/teaching-real-lessons-fake-worlds/</loc>
     <lastmod>2025-12-02T07:09:54-08:00</lastmod>
@@ -212,9 +224,6 @@
     <loc>https://www.bonnycode.com/tags/readability/</loc>
     <lastmod>2025-07-17T11:22:45-07:00</lastmod>
   </url><url>
-    <loc>https://www.bonnycode.com/categories/software-engineering/</loc>
-    <lastmod>2025-07-17T11:22:45-07:00</lastmod>
-  </url><url>
     <loc>https://www.bonnycode.com/tags/design/</loc>
     <lastmod>2025-07-16T10:53:03-07:00</lastmod>
   </url><url>
@@ -312,12 +321,6 @@
     <lastmod>2025-07-17T11:22:45-07:00</lastmod>
   </url><url>
     <loc>https://www.bonnycode.com/tags/code-reading/</loc>
-    <lastmod>2025-07-16T21:14:13-07:00</lastmod>
-  </url><url>
-    <loc>https://www.bonnycode.com/tags/curriculum/</loc>
-    <lastmod>2025-07-16T10:53:03-07:00</lastmod>
-  </url><url>
-    <loc>https://www.bonnycode.com/tags/education/</loc>
     <lastmod>2025-07-16T21:14:13-07:00</lastmod>
   </url><url>
     <loc>https://www.bonnycode.com/posts/the-syllabus/</loc>

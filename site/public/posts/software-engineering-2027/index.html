@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" style="font-size: 105%">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+  <meta name="author" content="Lucas Pierce">
+
+  
+  
+  <meta name="description" content="My plan for teaching software engineering judgment through simulated worlds.">
+  
+
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="https://www.bonnycode.com//images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://www.bonnycode.com//images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://www.bonnycode.com//images/favicon-16x16.png">
+
+  
+  
+  <meta name="keywords" content='hugo latex theme blog texify texify2 texify3 michael neuper'>
+  
+
+  
+  
+  <link rel="stylesheet" href='/katex/katex.min.css'>
+<script defer defer src='/katex/katex.min.js'></script>
+<script defer src='/katex/contrib/auto-render.min.js'></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$', right: '$', display: false},
+              {left: '\\(', right: '\\)', display: false},
+              {left: '\\[', right: '\\]', display: true}
+          ],
+          throwOnError : false
+        });
+    });
+</script>
+  
+
+  
+  
+
+  
+  <meta property="og:url" content="https://www.bonnycode.com/posts/software-engineering-2027/">
+	<meta property="og:site_name" content="BonnyCode">
+	<meta property="og:title" content="Teaching Software Engineering in 2027">
+	<meta property="og:description" content="My plan for teaching software engineering judgment through simulated worlds.">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-01T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-12-01T00:00:00+00:00">
+		<meta property="article:tag" content="Education">
+		<meta property="article:tag" content="Teaching">
+		<meta property="article:tag" content="Curriculum">
+		<meta property="article:tag" content="Software Engineering">
+
+
+  
+  <link rel="canonical" href="https://www.bonnycode.com/posts/software-engineering-2027/">
+
+  
+  
+  
+	<meta itemprop="name" content="Teaching Software Engineering in 2027">
+	<meta itemprop="description" content="My plan for teaching software engineering judgment through simulated worlds.">
+	<meta itemprop="datePublished" content="2026-12-01T00:00:00+00:00">
+	<meta itemprop="dateModified" content="2026-12-01T00:00:00+00:00">
+	<meta itemprop="wordCount" content="2176">
+	<meta itemprop="keywords" content="Education,Teaching,Curriculum,Software Engineering">
+
+  
+  
+  
+    <link rel="stylesheet" href="/css/common.min.0535ea1bd10c220dd0b433245518579f1f17174fc7bffbece54871b9aae1b88f.css" integrity="sha256-BTXqG9EMIg3QtDMkVRhXnx8XF0/Hv/vs5UhxuarhuI8=" crossorigin="anonymous">
+  
+
+  
+  
+    <link rel="stylesheet" href="/css/content.min.90154405494b216d851cfbd952d65d98b15bacebe13d65e928e30d78a4457f98.css" integrity="sha256-kBVEBUlLIW2FHPvZUtZdmLFbrOvhPWXpKOMNeKRFf5g=" crossorigin="anonymous">
+  
+
+  
+  
+  <title>Teaching Software Engineering in 2027 - BonnyCode</title>
+  
+
+  
+  
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Teaching Software Engineering in 2027">
+	<meta name="twitter:description" content="My plan for teaching software engineering judgment through simulated worlds.">
+
+
+  
+
+
+  <link rel="stylesheet" href="/css/single.min.be2da7a982252421d90f4578f4b4fbaf28fd3cb622b5b7079aae0999f0ecfeb0.css" integrity="sha256-vi2nqYIlJCHZD0V49LT7ryj9PLYitbcHmq4JmfDs/rA=" crossorigin="anonymous">
+
+
+  <link rel="stylesheet" href="/css/single.min.78a121b7d7a160420f9daab0ea13add66c37b9c44f27bba07b27207e2b0975d2.css" integrity="sha256-eKEht9ehYEIPnaqw6hOt1mw3ucRPJ7ugeycgfisJddI=" crossorigin="anonymous">
+
+
+</head>
+
+<body>
+  <div id="wrapper">
+    
+
+
+
+<header id="header">
+  <h1>
+    <a href="https://www.bonnycode.com/">
+<svg width="40"
+  height="43" id="Layer_1" fill="currentColor" stroke="currentColor" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422.89 448.32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: var(--random-color, #ed3293);
+      }
+
+      .cls-1, .cls-2 {
+        stroke-miterlimit: 10;
+        stroke-width: 12px;
+      }
+    </style>
+  </defs>
+  <g id="potion-bottle-pattern-7">
+    <path class="cls-2" d="M337.62,91.46c-14.26,3.88-27.62,10.43-41.14,16.4-13.52,5.97-27.49,11.46-42.19,13.02-7.95.84-16.16.36-23.89-1.64v-30.32c4.86-1.56,8.4-6.06,8.4-11.44v-3.39c0-6.67-5.4-12.07-12.07-12.07h-12.27c1.53-12.25,2.86-24.52,3.86-36.82.32-3.93.52-8.19-1.66-11.48-2.61-3.91-7.71-5.13-12.34-5.96-20.22-3.6-35.89-.56-56.43-.75-4.53-.04-9.16.01-13.45,1.47-4.29,1.45-8.27,4.55-9.65,8.87-1.11,3.47-.45,7.23.22,10.81,2.22,11.8,3.76,22.91,5.14,33.86h-16.92c-6.67,0-12.07,5.4-12.07,12.07v3.39c0,5.38,3.54,9.88,8.4,11.44v84.54L8.89,246.62l53.95,166.04c4.52,13.92,17.49,23.34,32.13,23.34h150.05c14.63,0,27.6-9.42,32.13-23.34l53.95-166.04-100.68-73.15v-19.58c12.15,13.99,32.15,19.29,50.6,17.44,18.58-1.86,35.92-10.01,52.24-19.09,11.11-6.18,22.24-12.97,34.73-15.36,12.49-2.39,26.96.66,34.42,10.96,3.17-17.09,6.34-34.19,9.51-51.28-23.18-10.13-49.87-11.75-74.28-5.1Z"/>
+  </g>
+  <g id="potion-bottle-pattern-7-2" data-name="potion-bottle-pattern-7">
+    <path class="cls-1" d="M8.89,252.93l53.95,166.04c4.52,13.92,17.49,23.34,32.13,23.34h150.05c14.63,0,27.6-9.42,32.13-23.34l53.95-166.04-81.52,10.88c-24-3.79-48-7.59-72-11.39-17,2.13-34,4.26-51,6.39l-60,6-57.68-11.88Z"/>
+  </g>
+</svg>
+
+      
+      Bonnycode</a>
+    <button id="dark-mode-toggle" class="dark-mode-toggle" aria-label="Toggle theme">
+        <svg width="2rem" height="2rem" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 496">
+        <path fill="currentColor" d="M8,256C8,393,119,504,256,504S504,393,504,256,393,8,256,8,8,119,8,256ZM256,440V72a184,184,0,0,1,0,368Z" transform="translate(-8 -8)"/>
+        </svg>
+    </button>
+  </h1>
+
+  
+
+
+  <nav>
+    
+    <span class="nav-bar-item">
+      
+        <span class="icon"><svg width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17,11H16a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm0,4H16a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2ZM11,9h6a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2ZM21,3H7A1,1,0,0,0,6,4V7H3A1,1,0,0,0,2,8V18a3,3,0,0,0,3,3H18a4,4,0,0,0,4-4V4A1,1,0,0,0,21,3ZM6,18a1,1,0,0,1-2,0V9H6Zm14-1a2,2,0,0,1-2,2H7.82A3,3,0,0,0,8,18V5H20Zm-9-4h1a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2Zm0,4h1a1,1,0,0,0,0-2H11a1,1,0,0,0,0,2Z"/></svg>
+</span>
+      
+      <a class="link" href="/posts/">Blog</a>
+    </span>
+    
+    <span class="nav-bar-item">
+      
+        <span class="icon"><svg width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.88,16.88a3,3,0,0,0,0,4.24,3,3,0,0,0,4.24,0,3,3,0,0,0-4.24-4.24Zm2.83,2.83a1,1,0,0,1-1.42-1.42,1,1,0,0,1,1.42,0A1,1,0,0,1,5.71,19.71ZM5,12a1,1,0,0,0,0,2,5,5,0,0,1,5,5,1,1,0,0,0,2,0,7,7,0,0,0-7-7ZM5,8a1,1,0,0,0,0,2,9,9,0,0,1,9,9,1,1,0,0,0,2,0,11.08,11.08,0,0,0-3.22-7.78A11.08,11.08,0,0,0,5,8Zm10.61.39A15.11,15.11,0,0,0,5,4,1,1,0,0,0,5,6,13,13,0,0,1,18,19a1,1,0,0,0,2,0A15.11,15.11,0,0,0,15.61,8.39Z"/></svg>
+</span>
+      
+      <a class="link" href="/index.xml">RSS</a>
+    </span>
+    
+    <span class="nav-bar-item">
+      
+        <span class="icon"><svg width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1">...</svg></span>
+      
+      <a class="link" href="https://github.com/jackalnom">GitHub</a>
+    </span>
+    
+    <span class="nav-bar-item">
+      
+        <span class="icon"><svg width="1em" height="1em" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">...</svg></span>
+      
+      <a class="link" href="https://www.linkedin.com/in/lucaspierce/">LinkedIn</a>
+    </span>
+    
+  </nav>
+</header>
+<hr class="head-rule"></hr>
+
+<script>
+  function generateRandomHueColor() {
+    const hue = Math.floor(Math.random() * 360); 
+    const saturation = 82; 
+    const lightness = 56; 
+
+    return `hsl(${hue}, ${saturation}%, ${lightness}%)`;
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const svg = document.getElementById('Layer_1');
+    svg.style.setProperty('--random-color', generateRandomHueColor());
+  });
+</script>
+    
+<main id="main" class="post">
+  
+  <div class="post-heading">
+    <h1 class="post-title">Teaching Software Engineering in 2027</h1>
+    <div class="publish-metadata">
+      
+      
+        <svg width="0.75em" height="0.75em" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21M16 7C16 9.20914 14.2091 11 12 11C9.79086 11 8 9.20914 8 7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Lucas Pierce
+        &nbsp;
+      
+      
+      <svg width="0.75em" height="0.75em" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 9H21M7 3V5M17 3V5M6 13H8M6 17H8M11 13H13M11 17H13M16 13H18M16 17H18M6.2 21H17.8C18.9201 21 19.4802 21 19.908 20.782C20.2843 20.5903 20.5903 20.2843 20.782 19.908C21 19.4802 21 18.9201 21 17.8V8.2C21 7.07989 21 6.51984 20.782 6.09202C20.5903 5.71569 20.2843 5.40973 19.908 5.21799C19.4802 5 18.9201 5 17.8 5H6.2C5.0799 5 4.51984 5 4.09202 5.21799C3.71569 5.40973 3.40973 5.71569 3.21799 6.09202C3 6.51984 3 7.07989 3 8.2V17.8C3 18.9201 3 19.4802 3.21799 19.908C3.40973 20.2843 3.71569 20.5903 4.09202 20.782C4.51984 21 5.07989 21 6.2 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      1 December 2026
+      
+      
+        &nbsp;
+        <span>
+          <svg width="0.75em" height="0.75em" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15.4998 5.49994L18.3282 8.32837M3 20.9997L3.04745 20.6675C3.21536 19.4922 3.29932 18.9045 3.49029 18.3558C3.65975 17.8689 3.89124 17.4059 4.17906 16.9783C4.50341 16.4963 4.92319 16.0765 5.76274 15.237L17.4107 3.58896C18.1918 2.80791 19.4581 2.80791 20.2392 3.58896C21.0202 4.37001 21.0202 5.63634 20.2392 6.41739L8.37744 18.2791C7.61579 19.0408 7.23497 19.4216 6.8012 19.7244C6.41618 19.9932 6.00093 20.2159 5.56398 20.3879C5.07171 20.5817 4.54375 20.6882 3.48793 20.9012L3 20.9997Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          2176 words
+        </span>
+      
+      
+      
+        
+      
+      
+        &nbsp;
+        <span>
+          <svg width="0.75em" height="0.75em" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 7V12L14.5 13.5M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          ~11 mins
+        </span>
+      
+    </div>
+  </div>
+
+  
+  <div>
+    
+    <a class="link tag" href='https://www.bonnycode.com/tags/education'>#education</a>
+    
+    <a class="link tag" href='https://www.bonnycode.com/tags/teaching'>#teaching</a>
+    
+    <a class="link tag" href='https://www.bonnycode.com/tags/curriculum'>#curriculum</a>
+    
+    <a class="link tag" href='https://www.bonnycode.com/tags/software-engineering'>#software engineering</a>
+    
+    <br></br>
+  </div>
+  
+  
+  <article class="content ">
+    
+    <p>I’m teaching CSC 3100 Software Engineering at Cal Poly in spring 2027. There are three things I want students to get better at:</p>
+<ol>
+<li>Designing software in the face of often uncertain, incorrect, and changing requirements.</li>
+<li>Creating mechanisms to rapidly deliver high-quality software.</li>
+<li>Accomplishing both while navigating the competing interests, expectations, and sometimes distrust of other people.</li>
+</ol>
+<p>I don’t believe universities have traditionally done a good job of teaching these competencies. A big part of the challenge is how heavily they rely on judgment. It’s easy to teach software engineering as a collection of terminology, design patterns, and dogma. It’s much harder to teach students when an abstraction is worth introducing or when technical debt is worth incurring. It’s difficult to teach students to move beyond painting by numbers.</p>
+<p>And what is judgment if not the secret sauce of staff engineers? Over the years, I sat through hundreds of promotion reviews at big tech companies. Promotion, even for individual contributors, was never primarily about raw technical skills. It was about demonstrated impact and judgment. Could I trust this person with a problem we still didn’t know how to define? Even the fastest-growing developers needed a certain number of reps to develop that judgment. You have to be responsible for decisions, live through the consequences, try again, hate Jeff, find out that Jeff isn’t actually that bad, etc., etc.<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>While agentic coding is diminishing the relative value of some skills traditionally taught to software engineers, I believe it opens up an interesting pedagogical possibility. As the mechanics of writing code become less of a bottleneck, could we design a curriculum that helps students speed-run some of the experiences that develop engineering judgment? Not that they’ll leave class as staff engineers, but perhaps we can give them a head start.</p>
+<p>My plan is to have students run their own potion shops in a simulated world (potions and gnomes, oh my!). Students will work in teams to make decisions, build software around those decisions, and see firsthand why plans so often go awry. This gives me the controlled setting of traditional toy problems while preserving the ambiguity, uncertainty, and messiness of real-world problems. While the world is simulated, all of the software engineering is as real as can be. My goal is for students to leave the class with a foundation on which to build their future engineering judgment.</p>
+<figure><img src="/duchess.png"
+			alt="Asking a customer when they like to shop"><figcaption>
+			<p>Figure 1: Asking Duchess Purry when she likes to shop</p>
+		</figcaption>
+</figure>
+
+<h2 id="how-the-simulation-works-and-what-it-teaches">How the simulation works and what it teaches</h2>
+<p>In the first hour of lab, students get their potion shops online. They compete in small corporations, basically teams of seven or eight, and each student starts out running one shop in the team’s shared codebase. The shops stay open around the clock for the next fifteen weeks in a world with more than fifteen thousand simulated customers. Students have to figure out which potions to brew, when to staff their shops, how to get raw materials across the map, and whether it’s worth taking out a loan to pay for all of this.</p>
+<p>If that sounds a bit overwhelming, that’s okay! The real world is big, scary, and messy. Students need to learn how to distill a vast expanse of information and options into a prioritized list of improvements. How do you justify your choice of priorities? How do you measure whether it’s working? How do you know when to pivot? How do you make all that happen when Steve just broke the build (again!)? And Janet just spent all the corporation’s gold on upgrading her shop, so now you’re broke.</p>
+<p>The class is broken into two seasons. Season 1 focuses primarily on students’ ability to rapidly and reliably deliver software. Students start by working on individual shops with well-defined objectives:</p>
+<ul>
+<li>Week 1: just get your shop working and selling.</li>
+<li>Week 2: make your first custom potion and sell it. This gives students exposure to the game world, a chance to become opinionated about it, and an opportunity to learn the basics of pushing code without hurting their teammates.</li>
+<li>By Week 6: they are still working primarily on their individual shops but are pursuing more ambiguous objectives like profitability.</li>
+</ul>
+<p>Throughout Season 1, students will exercise their skills in distributed source control, code reviews, CI/CD, automated testing strategies, deployment, observability, and debugging. I want them to develop judgment around the practices that allow them to move quickly without constantly breaking things.</p>
+<figure><img src="/decisions.png"
+			alt="Decisions are controlled programmatically for each shop/corporation"><figcaption>
+			<p>Figure 2: Shops are controlled purely by API</p>
+		</figcaption>
+</figure>
+
+<p>Season 2 shifts the focus to software design and collaborative development. Rather than being judged on the performance of their individual shops, students now have to accomplish objectives as a corporation. Again, we start with more scripted objectives and end with a competition to build the most profitable corporation.</p>
+<p>Maybe most importantly, students don’t get a fresh codebase every week. They have to live with the decisions they made when they understood considerably less about the problem they were trying to solve. Much of software architecture is about enabling software to evolve. When you’re always starting from scratch week-to-week, you miss out on much of the motivation for designing software the way we do. As the software grows in complexity and students start tackling problems that span multiple shops, the merits and shortcomings of those earlier decisions will become apparent. I want students to develop real judgment around abstraction, information hiding, separation of concerns, coupling, and cohesion through that experience.</p>
+<p>They will learn enough UML to communicate their designs to their teammates and to me and gain practice in critiquing designs. Some of my most valuable learning experiences in industry came from sitting down with more experienced engineers and talking through designs. I want to recreate that experience for students. The goal is to learn how to design software that accommodates change without introducing unnecessary complexity.</p>
+<figure><img src="/world.png"
+			alt="A view of the world"><figcaption>
+			<p>Figure 3: A view into the fictional world</p>
+		</figcaption>
+</figure>
+
+<p>Of course, designing software that accommodates change is only part of the challenge. Doing so with other human beings is often the harder part. Students will have to deal with interpersonal conflict, teammates not pulling their weight, and competing priorities. These are part of what I want students to learn to navigate, not incidental challenges of group work.</p>
+<p>That said, students are still individually responsible for understanding the work their team does. A substantial portion of the grade comes from individual, in-class written exams that require students to justify and critique design decisions. I want to assess not just what students accomplished but also their ability to reason about the decisions they made along the way.</p>
+<h2 id="but-what-about">But what about…</h2>
+<p>I teach my database classes in a similar way, so I can guess at a few of the objections. Apologies if this reads too much like Aquinas<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup>.</p>
+<h3 id="objection-1--are-you-just-teaching-students-how-to-beat-your-game-rather-than-how-to-engineer-software">Objection 1 — Are you just teaching students how to beat your game rather than how to engineer software?</h3>
+<p><em>I answer:</em> If I’ve failed in my design of the game, yes.</p>
+<p>I have reason to believe I can pull it off. I’ve built simulations for decades, built games for about as long, and used games for pedagogy for five years now. When designing a simulation like this, I go through tens of thousands of runs with different parameters and strategies, which gives me a fairly good idea of the level of sophistication required to “win” the game. If it’s just “discover this one neat trick and you have the most profitable shop,” I’ve failed miserably in my job.</p>
+<p>The intent is to create a world in which accomplishing increasingly sophisticated objectives requires students to confront increasingly interesting engineering problems. You can read more about <a href="/posts/teaching-real-lessons-fake-worlds/">how I develop my simulations</a>.</p>
+<h3 id="objection-2--that-sounds-great-but-cant-students-still-just-slop-their-way-to-winning">Objection 2 — That sounds great, but can’t students still just slop their way to winning?</h3>
+<p><em>I answer:</em> Kind of. But no more so than we already do in industry, and certainly less so, I believe, than traditional assignments allow.</p>
+<p>First, the software runs 24/7. If students break their code, they directly hurt their shops’ ability to meet their objectives. Second, good engineering is not “I read the GoF design patterns book and applied it.” It is using techniques like separation of concerns and modularity to create software that evolves in the right ways. If students try to spaghetti their way to success, they’ll increasingly feel the cost of that approach as they layer more complexity into the software. Especially when seven or eight students are all trying to meet new requirements in the same codebase week-to-week.</p>
+<p>To a certain extent, I think this objection presumes that good software engineering is primarily an aesthetic concern rather than a practical one: how do I make software that evolves to meet requirements without breaking?</p>
+<p>Additionally, I’ll be holding weekly design sessions with students where they walk through their current design (or lack thereof) and the pain points they’re encountering. What I like to call the airing of grievances. In these meetings, I’ll reinforce lecture material by connecting architectural and design principles to the problems students are actually experiencing.</p>
+<p>When we sit down the following week, I want to ask them what they expected their design to handle and where it gave them trouble. Maybe two shops needed different pricing rules and the team had assumed one would do. What led them to that assumption? Could they have spotted the problem earlier? I want them to get used to asking those questions about their own work. That’s what I mean by healthy epistemic habits.</p>
+<p>Rather than being taught to follow design principles dogmatically, students will learn through experience why those principles matter. This will also help them avoid the overengineering trap, which is often even more painful in practice.</p>
+<h3 id="objection-3--how-do-you-deal-with-unbalanced-effort-on-teams">Objection 3 — How do you deal with unbalanced effort on teams?</h3>
+<p><em>I answer:</em> I don’t have a perfect solution, but I do have mitigations.</p>
+<p>Everyone starts by signing on to a set of operating agreements. One of the first assignments asks each team to write down its own standards, so teammates have something to point to when they disagree about what they owe each other. I check in with teams regularly, and peer reviews give me another way to spot cases where one person is carrying more than their share.</p>
+<p>When that happens, I usually start by helping students talk it through. I think there’s a point where shielding students from every unfair situation gets in the way of what I’m trying to teach. Sooner or later, they’ll have to tell a teammate they’re carrying more than their share of the work; or one of many other difficult conversations. I’d rather they get some practice having those conversations while I’m around to help. I leave stepping in to resolve such situations myself as a last resort.</p>
+<p>All that said, while group work is critical for what I want students to learn in the class, I still want to make sure students individually have learned what they need to learn. A substantial part of each student’s grade comes from individual, in-class written exams where I ask them to critique their own team’s design. Why did this choice seem reasonable at the time? What got harder because of it? Knowing what you know now, would you make the same call? Seven people may have helped design the thing, but each of them owes me their own answer.</p>
+<h3 id="objection-4--why-arent-you-teaching-how-to-use-claude-code-or-codex-or-my-random-favorite-coding-harness-of-the-week">Objection 4 — Why aren’t you teaching how to use Claude Code or Codex? Or my random favorite coding harness of the week?</h3>
+<p><em>I answer:</em> I am, but that isn’t the focus of the class.</p>
+<p>There will be a workshop where I walk through the tools I use, how I use them, and why. This will be less about declaring the “one true path” and more about demonstrating one possible way of working.</p>
+<p>Separately, I’m teaching a seminar in the spring semester (CSC 4191) where I’m bringing in guest speakers from across industry to show how they use these tools to develop software (amongst other related topics).</p>
+<p>Students can use AI in this class, and I’ll help them learn how to do so. But the mechanics of agentic tooling are changing rapidly. I’m much more interested in developing the engineering judgment that students will need regardless of which tools they’re using a few years from now.</p>
+<h2 id="closing-thoughts">Closing thoughts</h2>
+<p>I write posts like this partly to share what I’m doing, but primarily as a form of accountability to myself. I’m putting in writing <a href="/posts/where-feedback-goes-to-die/">what I’m doing and why</a>. After the semester ends, I’ll debrief on what worked and what didn’t and resist the temptation to pretend that every failure was what I intended all along. In the meantime, please reach out if you have thoughts or criticisms. Class doesn’t start until the end of January, and I still have time to make adjustments.</p>
+<figure><img src="/shop.png"
+			alt="Customers shopping in real time"><figcaption>
+			<p>Figure 4: a real-time view of customers shopping</p>
+		</figcaption>
+</figure>
+
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Aristotle made a similar observation about practical
+wisdom (<em>phronesis</em>) some 2,400 years ago in his
+<em>Nicomachean Ethics</em>. He noted that
+young people could become accomplished mathematicians
+but that practical wisdom required experience with
+particular circumstances, something acquired only
+over time.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>I&rsquo;m not sorry.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+
+    
+  </article>
+
+  <button onclick="topFunction()" id="back-to-top" title="Go to top">Back to Top</button>
+
+  
+
+<div id="sharingbuttons">
+    
+    
+
+    
+    
+
+    
+    
+
+    
+    
+    <a class="resp-sharing-button__link" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fwww.bonnycode.com%2fposts%2fsoftware-engineering-2027%2f" target="_blank" rel="noopener" aria-label="">
+      <div class="resp-sharing-button resp-sharing-button--linkedin resp-sharing-button--small"><div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.5 21.5h-5v-13h5v13zM4 6.5C2.5 6.5 1.5 5.3 1.5 4s1-2.4 2.5-2.4c1.6 0 2.5 1 2.6 2.5 0 1.4-1 2.5-2.6 2.5zm11.5 6c-1 0-2 1-2 2v7h-5v-13h5V10s1.6-1.5 4-1.5c3 0 5 2.2 5 6.3v6.7h-5v-7c0-1-1-2-2-2z"/></svg>
+        </div>
+      </div>
+    </a>
+    
+
+    
+    
+    <a class="resp-sharing-button__link" href="https://reddit.com/submit/?url=https%3a%2f%2fwww.bonnycode.com%2fposts%2fsoftware-engineering-2027%2f&amp;resubmit=true&amp;title=Teaching%20Software%20Engineering%20in%202027" target="_blank" rel="noopener" aria-label="">
+      <div class="resp-sharing-button resp-sharing-button--reddit resp-sharing-button--small"><div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 11.5c0-1.65-1.35-3-3-3-.96 0-1.86.48-2.42 1.24-1.64-1-3.75-1.64-6.07-1.72.08-1.1.4-3.05 1.52-3.7.72-.4 1.73-.24 3 .5C17.2 6.3 18.46 7.5 20 7.5c1.65 0 3-1.35 3-3s-1.35-3-3-3c-1.38 0-2.54.94-2.88 2.22-1.43-.72-2.64-.8-3.6-.25-1.64.94-1.95 3.47-2 4.55-2.33.08-4.45.7-6.1 1.72C4.86 8.98 3.96 8.5 3 8.5c-1.65 0-3 1.35-3 3 0 1.32.84 2.44 2.05 2.84-.03.22-.05.44-.05.66 0 3.86 4.5 7 10 7s10-3.14 10-7c0-.22-.02-.44-.05-.66 1.2-.4 2.05-1.54 2.05-2.84zM2.3 13.37C1.5 13.07 1 12.35 1 11.5c0-1.1.9-2 2-2 .64 0 1.22.32 1.6.82-1.1.85-1.92 1.9-2.3 3.05zm3.7.13c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9.8 4.8c-1.08.63-2.42.96-3.8.96-1.4 0-2.74-.34-3.8-.95-.24-.13-.32-.44-.2-.68.15-.24.46-.32.7-.18 1.83 1.06 4.76 1.06 6.6 0 .23-.13.53-.05.67.2.14.23.06.54-.18.67zm.2-2.8c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm5.7-2.13c-.38-1.16-1.2-2.2-2.3-3.05.38-.5.97-.82 1.6-.82 1.1 0 2 .9 2 2 0 .84-.53 1.57-1.3 1.87z"/></svg>
+        </div>
+      </div>
+    </a>
+    
+
+    
+    
+
+    
+    
+
+    
+    
+</div>
+  <div class="paginator">
+    
+    <a class="link" href="https://www.bonnycode.com/posts/three-villages/" title="Three villages">← prev</a>
+    
+    
+    <a></a>
+    
+  </div>
+  <div class="comment">
+    
+    
+    
+    
+  </div>
+  
+  
+</main>
+
+    <footer id="footer">
+  <div>
+    <span></span>
+  </div>
+  <div>
+    <span>Copyright © 2026 <a href="/about/">Lucas Pierce</a></span>
+  </div>
+</footer>
+
+  </div>
+
+  
+  <script src='https://www.bonnycode.com/js/script.js' defer></script>
+
+  
+  
+  <link media="screen" rel="stylesheet" href="https://www.bonnycode.com/css/styles.css" />
+  
+
+  
+  
+
+  
+  
+
+</body>
+
+</html>
